@@ -44,6 +44,12 @@ Get-FileHash .\Bublek-Server.exe
 - **Al traducir**, las páginas se envían a Claude, de Anthropic, con tu cuenta.
 - **Las traducciones validadas** (los textos, no las páginas) se comparten con los demás usuarios de Bublek. Puedes desactivarlo en «Carpetas y ajustes».
 
+Todos los detalles, en la [política de privacidad](https://bublek.demofilo.net/privacidad).
+
 ## Actualizar y desinstalar
 
-Para actualizar, descarga el instalador nuevo y ejecútalo encima: se conservan tus datos. Para quitarlo, usa «Aplicaciones instaladas» de Windows. Tus cómics no se borran.
+Bublek se actualiza solo: la app, al cerrarla; el servidor, cuando nadie está leyendo ni traduciendo. Solo instala versiones firmadas por nosotros.
+
+Si tienes la app 0.1 o el servidor 0.6, instala la versión nueva a mano por última vez, encima de la que tienes: se conservan tus datos.
+
+Para quitarlo, usa «Aplicaciones instaladas» de Windows. Tus cómics no se borran.
