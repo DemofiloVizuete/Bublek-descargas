@@ -1,15 +1,16 @@
 # Bublek
 
-Lee tus cómics en tu idioma. Bublek guarda y traduce al español los cómics que tienes en tu PC, y te deja leerlos desde el navegador, el móvil o la app de Windows.
+Lee tus cómics en tu idioma. Bublek guarda y traduce al español los cómics que tienes en tu PC, y te deja leerlos desde el navegador, el móvil o las apps de Windows y Android.
 
 Aquí están los instaladores. **Bublek funciona por invitación:** puedes descargarlo, pero para usar la app o leer desde fuera de casa necesitas una cuenta.
 
 | Descarga | Para qué | Dónde se instala |
 |---|---|---|
 | [**Bublek Server**](https://github.com/DemofiloVizuete/Bublek-descargas/releases/latest/download/Bublek-Server.exe) | Guarda y traduce tus cómics | En el PC donde los tienes |
-| [**Bublek**](https://github.com/DemofiloVizuete/Bublek-descargas/releases/latest/download/Bublek.exe) | Leer, también sin conexión | En cualquier PC donde quieras leer |
+| [**Bublek para Windows**](https://github.com/DemofiloVizuete/Bublek-descargas/releases/latest/download/Bublek.exe) | Leer, también sin conexión | En cualquier PC donde quieras leer |
+| [**Bublek para Android**](https://github.com/DemofiloVizuete/Bublek-descargas/releases/latest/download/Bublek.apk) | Leer, también sin conexión | En tu móvil o tableta |
 
-Los dos son para Windows 10 (versión 1809) o Windows 11 de 64 bits. No piden permisos de administrador.
+Los de Windows necesitan Windows 10 (versión 1809) o Windows 11 de 64 bits y no piden permisos de administrador. El de Android necesita Android 8 o posterior.
 
 ## Cómo empezar
 
@@ -27,6 +28,12 @@ irm https://claude.ai/install.ps1 | iex
 ```
 
 Después escribe `claude` e inicia sesión. Cada traducción gasta uso de tu plan, y Bublek solo traduce cuando se lo pides.
+
+## Instalar en Android
+
+1. Abre el enlace de **Bublek para Android** en el móvil y abre el archivo descargado.
+2. La primera vez, Android te pedirá permiso para que tu navegador instale aplicaciones. Puedes quitarlo después.
+3. Si Play Protect avisa de que no conoce al desarrollador, es porque la app no está en Google Play.
 
 ## Windows dice que no reconoce la aplicación
 
@@ -48,8 +55,8 @@ Todos los detalles, en la [política de privacidad](https://bublek.demofilo.net/
 
 ## Actualizar y desinstalar
 
-Bublek se actualiza solo: la app, al cerrarla; el servidor, cuando nadie está leyendo ni traduciendo. Solo instala versiones firmadas por nosotros.
+Bublek se actualiza solo: la app de Windows, al cerrarla; el servidor, cuando nadie está leyendo ni traduciendo. La app de Android te avisa y se instala al pulsar «Instalar». Solo se aceptan versiones firmadas por nosotros.
 
 Si tienes la app 0.1 o el servidor 0.6, instala la versión nueva a mano por última vez, encima de la que tienes: se conservan tus datos.
 
-Para quitarlo, usa «Aplicaciones instaladas» de Windows. Tus cómics no se borran.
+Para quitarlo, usa «Aplicaciones instaladas» de Windows o los ajustes de Android. Tus cómics no se borran.
